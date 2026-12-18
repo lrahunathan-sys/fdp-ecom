@@ -45,7 +45,7 @@ class EcomHandler(BaseHTTPRequestHandler):
           <ul>{cart_list}</ul>
           <a href="/clear">Clear Cart</a>
           <hr>
-          <buttton>Pay now</button>
+          <buttton>New Pay now</button>
         </body>
         </html>
         """

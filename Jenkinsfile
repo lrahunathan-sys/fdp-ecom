@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('1. Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/nbms12/fdp-ecom.git'
+                git branch: 'main', url: 'https://github.com/lrahunathan-sys/fdp-ecom.git'
             }
         }
 
